@@ -1,0 +1,39 @@
+[server]
+host = "localhost"
+port = 8070
+cookie_domain = ".vayload.dev"
+origins = []
+
+[security]
+jwt_public_key = "xxx"
+jwt_private_key = "xxx"
+jwt_expiration_time = 15
+jwt_refresh_expiration_days = 15
+
+[database]
+url = "sqlite:./data/vayload_registry.db"
+token = ""
+
+[oauth.github_web]
+client_id = "xxx"
+client_secret = "xxx"
+redirect_url = "xxx"
+
+[oauth.github_cli]
+client_id = "xxx"
+client_secret = "xxx"
+redirect_url = "xxx"
+
+[oauth.google_web]
+client_id = "xxx"
+client_secret = "xxx"
+redirect_url = "xxx"
+
+[oauth.google_cli]
+client_id = "xxx"
+client_secret = "xxx"
+redirect_url = "xxx"
+
+[storage] 
+provider = "local"
+local_dir = "./storage"
